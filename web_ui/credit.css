@@ -1,0 +1,24 @@
+footer {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.developer-credit {
+  margin-left: auto;
+  color: #8a9b9f;
+  font-size: 10px;
+  letter-spacing: .15px;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  footer {
+    gap: 6px;
+  }
+
+  .developer-credit {
+    width: 100%;
+    order: 3;
+    margin-left: 0;
+  }
+}

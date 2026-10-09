@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989957867700",
+    "project_id": "neam-4e06c",
+    "storage_bucket": "neam-4e06c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989957867700:android:aabc9f83d8413e741a6fe1",
+        "android_client_info": {
+          "package_name": "com.example.neam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApmmSm5x2i77Bq72hvG66Hzpd05zP5ah8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

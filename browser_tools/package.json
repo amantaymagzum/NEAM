@@ -1,0 +1,11 @@
+{
+  "name": "neam-browser-adapters",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/browser.js src/redirect.js --bundle --minify --format=iife --target=es2020 --outdir=../mobile/web --entry-names=neam-[name]"
+  },
+  "dependencies": {"@azure/msal-browser": "5.23.0"},
+  "devDependencies": {"esbuild": "0.25.10"}
+}
